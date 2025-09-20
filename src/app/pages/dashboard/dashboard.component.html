@@ -1,0 +1,71 @@
+<div class="shell">
+    <aside class="sidebar" aria-label="Primary">
+        <div class="brand">
+            <img src="../../../assets/images/login-logo.png" height="100px" width="80px" alt="">
+        </div>
+        <nav class="nav">
+            <a class="nav-link" routerLink="/profile" routerLinkActive="active"
+                [routerLinkActiveOptions]="{ exact: true }">Dashboard</a>
+            <a class="nav-link" routerLink="/profile/users" routerLinkActive="active"
+                [routerLinkActiveOptions]="{ exact: true }">User
+                Page</a>
+            <a class="nav-link" routerLink="/profile/products" routerLinkActive="active"
+                [routerLinkActiveOptions]="{ exact: true }">Product Page</a>
+        </nav>
+        <div class="sidebar-footer">
+            <a class="muted c-pointer">Setting</a>
+            <a class="muted c-pointer">Help</a>
+            <a class="muted c-pointer" data-bs-toggle="modal" data-bs-target="#confirmModal">Logout</a>
+        </div>
+    </aside>
+
+    <div class="main">
+        <header class="topbar">
+            <div class="crumbs">{{pageTitle}}</div>
+            <div class="actions">
+                <button class="icon" aria-label="Notifications">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M18 8a6 6 0 10-12 0c0 7-3 9-3 9h18s-3-2-3-9" />
+                        <path d="M13.73 21a2 2 0 01-3.46 0" />
+                    </svg>
+                </button>
+                <img class="avatar" alt="User"
+                    src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wyMDkyMnwwfDF8c2VhcmNofDN8fHdvbWFufGVufDB8fHx8fDE3MDAwMDAwMDA" />
+            </div>
+        </header>
+        <router-outlet></router-outlet>
+    </div>
+</div>
+
+<div class="modal fade" id="confirmModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content p-0 border-0">
+
+            <div class="card confirm-card">
+                <div class="confirm-head"></div>
+
+                <!-- trash icon -->
+                <div class="trash-badge">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none">
+                        <path d="M3 6h18" stroke="#fff" stroke-width="2" stroke-linecap="round" />
+                        <path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" stroke="#fff" stroke-width="2" />
+                        <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6" stroke="#fff" stroke-width="2"
+                            stroke-linejoin="round" />
+                        <path d="M10 11v6M14 11v6" stroke="#fff" stroke-width="2" stroke-linecap="round" />
+                    </svg>
+                </div>
+
+                <!-- modal body -->
+                <div class="confirm-body">
+                    <h2 class="confirm-title">Are you sure !</h2>
+                    <p class="confirm-text">
+                        “Lorem Ipsum” is a placeholder text commonly used in the printing and publishing
+                    </p>
+                    <button type="button" class="btn btn-pill" (click)="logout()" data-bs-dismiss="modal">Log Out</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>

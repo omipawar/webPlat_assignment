@@ -1,0 +1,43 @@
+<main class="main card m-3">
+  <div class="card-like">
+    <div class="heading">Product Table</div>
+    <div class="divider"></div>
+
+    <div class="table-wrap">
+      <div class="row mb-4">
+        <div class="col-lg-4">
+          <select [(ngModel)]="sortOrder" (change)="sort()" class="form-select form-select-sm">
+            <option value="asc">Price Low to High</option>
+            <option value="desc">Price High to Low</option>
+          </select>
+        </div>
+      </div>
+      <div class="table-responsive">
+        <table class="table align-middle mb-0">
+          <thead>
+            <tr>
+              <th style="width:70px">ID</th>
+              <th style="min-width:180px">Title</th>
+              <th>Description</th>
+              <th style="width:120px">Category</th>
+              <th style="width:110px">Price(USD)</th>
+              <th style="width:90px">Image</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let p of products; let i =index;">
+              <td class="text-muted">{{i+1}}</td>
+              <td>{{p?.title || 'N/A'}}</td>
+              <td class="desc">{{p?.description || 'N/A'}}</td>
+              <td>{{p?.category || 'N/A'}}</td>
+              <td>{{(p?.price | currency:'INR') || "N/A"}}</td>
+              <td><a [href]="p?.thumbnail" target="_blank"><img src="../../../assets/images/Group 538.png" alt=""></a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </div>
+</main>

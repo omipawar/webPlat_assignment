@@ -1,0 +1,45 @@
+<main class="content" role="main">
+  <section class="welcome">
+    <div class="welcome-card">
+      <div class="welcome-bg" aria-hidden="true">
+        <svg viewBox="0 0 700 200" preserveAspectRatio="none">
+          <path d="M540 18c-40 40-30 100-8 140" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="2" />
+          <path d="M620 35c-60 10-70 70-34 120" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="2" />
+        </svg>
+      </div>
+      <div class="welcome-info">
+        <h2>WELCOME, <span class="caps">{{user?.firstName}} {{user?.lastName}}!</span></h2>
+        <div class="grid">
+          <div>
+            <span class="label">Test Team</span>
+            <div class="value">6666666666</div>
+          </div>
+          <div>
+            <span class="label">E-mail</span>
+            <div class="value">{{user?.email}}</div>
+          </div>
+          <div>
+            <span class="label">Sales Person</span>
+            <div class="value">Sales person name</div>
+          </div>
+          <div>
+            <span class="label">Contact Number</span>
+            <div class="value">0000000000</div>
+          </div>
+        </div>
+      </div>
+      <div class="welcome-side">
+        <img class="portrait" alt="Profile"
+          src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=200&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wyMDkyMnwwfDF8c2VhcmNofDE2fHxmYWNlfGVufDB8fHx8fDE3MDAwMDAwMDA" />
+        <button class="gear" aria-label="Edit">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3" />
+            <path
+              d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 01-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09a1.65 1.65 0 00-1-1.51 1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004 15a1.65 1.65 0 00-1.51-1H2.4a2 2 0 010-4h.09A1.65 1.65 0 004 8a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 008 4a1.65 1.65 0 001-1.51V2.4a2 2 0 014 0v.09A1.65 1.65 0 0014 4a1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9c0 .63.25 1.24.7 1.69.45.45 1.06.7 1.69.7h.21a2 2 0 010 4h-.21A2.4 2.4 0 0019.4 15z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </section>
+</main>
